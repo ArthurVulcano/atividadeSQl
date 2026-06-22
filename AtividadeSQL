@@ -1,0 +1,495 @@
+Atividade 1
+
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails;
+Atividade 2
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails;
+
+Atividade 3
+SELECT MIN(OrderID) AS MenorOrderID
+FROM OrderDetails;
+
+Atividade 4
+SELECT MAX(OrderID) AS MaiorOrderID
+FROM OrderDetails
+WHERE Quantity > 5;
+
+Atividade 5
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+WHERE ProductID = 3;
+
+Atividade 6
+SELECT MAX(OrderDetailID) AS MaiorOrderDetailID
+FROM OrderDetails
+WHERE Quantity < 10;
+
+Atividade 7
+SELECT MIN(ProductID) AS MenorProductID
+FROM OrderDetails;
+
+Atividade 8
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+ORDER BY ProductID ASC;
+
+Atividade 9
+SELECT MIN(OrderID) AS MenorOrderID
+FROM OrderDetails
+ORDER BY Quantity DESC;
+
+Atividade 10
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+WHERE ProductID <> 2;
+
+Atividade 11
+SELECT MIN(OrderDetailID) AS MenorOrderDetailID
+FROM OrderDetails
+ORDER BY OrderID ASC;
+
+Atividade 12
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+WHERE OrderID > 50;
+
+Atividade 13
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+WHERE ProductID = 4
+ORDER BY OrderDetailID;
+
+Atividade 14
+SELECT MIN(OrderDetailID) AS MenorOrderDetailID
+FROM OrderDetails
+WHERE Quantity > 15;
+
+Atividade 15
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+WHERE ProductID BETWEEN 5 AND 10;
+
+Atividade 16
+SELECT MIN(OrderID) AS MenorOrderID
+FROM OrderDetails
+WHERE Quantity % 5 = 0;
+
+Atividade 17
+SELECT MAX(OrderDetailID) AS MaiorOrderDetailID
+FROM OrderDetails
+ORDER BY Quantity;
+
+Atividade 18
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+WHERE OrderID < 30;
+
+Atividade 19
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+ORDER BY ProductID DESC;
+
+Atividade 20
+SELECT MIN(ProductID) AS MenorProductID
+FROM OrderDetails
+WHERE Quantity > 20;
+
+Atividade 21
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+WHERE ProductID = 6
+ORDER BY OrderID;
+
+Atividade 22
+SELECT MIN(OrderID) AS MenorOrderID
+FROM OrderDetails
+ORDER BY OrderDetailID ASC;
+
+Atividade 23
+SELECT MAX(OrderDetailID) AS MaiorOrderDetailID
+FROM OrderDetails
+WHERE ProductID > 10;
+
+Atividade 24
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+ORDER BY OrderID;
+
+Atividade 25
+SELECT MAX(OrderID) AS MaiorOrderID
+FROM OrderDetails
+WHERE Quantity < 10;
+
+Atividade 26
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+WHERE ProductID % 2 = 0;
+
+Atividade 27
+SELECT MAX(OrderDetailID) AS MaiorOrderDetailID
+FROM OrderDetails
+WHERE Quantity % 3 = 0;
+
+Atividade 28
+SELECT MIN(ProductID) AS MenorProductID
+FROM OrderDetails
+WHERE Quantity BETWEEN 5 AND 15;
+
+Atividade 29
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+WHERE OrderID BETWEEN 50 AND 100;
+
+Atividade 30
+SELECT MIN(OrderID) AS MenorOrderID
+FROM OrderDetails
+WHERE Quantity < 8
+ORDER BY ProductID;
+
+Atividade 31
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+ORDER BY OrderDetailID;
+
+Atividade 32
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+WHERE OrderID < 20;
+
+Atividade 33
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+WHERE ProductID < 10;
+
+Atividade 34
+SELECT MIN(OrderDetailID) AS MenorOrderDetailID
+FROM OrderDetails
+WHERE Quantity > 12;
+
+Atividade 35
+SELECT MAX(OrderID) AS MaiorOrderID
+FROM OrderDetails
+WHERE ProductID LIKE '2%';
+
+Atividade 36
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+WHERE OrderID BETWEEN 10 AND 30;
+
+Atividade 37
+SELECT MAX(OrderDetailID) AS MaiorOrderDetailID
+FROM OrderDetails
+WHERE ProductID BETWEEN 3 AND 8;
+
+Atividade 38
+SELECT MIN(OrderID) AS MenorOrderID
+FROM OrderDetails
+ORDER BY Quantity ASC;
+
+Atividade 39
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+WHERE ProductID NOT BETWEEN 5 AND 15;
+
+Atividade 40
+SELECT MIN(OrderDetailID) AS MenorOrderDetailID
+FROM OrderDetails
+WHERE Quantity > 18;
+
+Atividade 41
+SELECT MAX(OrderID) AS MaiorOrderID
+FROM OrderDetails
+ORDER BY ProductID;
+
+Atividade 42
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+WHERE ProductID < 12;
+
+Atividade 43
+SELECT MAX(OrderDetailID) AS MaiorOrderDetailID
+FROM OrderDetails
+WHERE Quantity BETWEEN 7 AND 14;
+
+Atividade 44
+SELECT MIN(OrderID) AS MenorOrderID
+FROM OrderDetails
+ORDER BY Quantity;
+
+Atividade 45
+SELECT MAX(Quantity) AS MaiorQuantidade
+FROM OrderDetails
+WHERE OrderID > 30;
+
+Atividade 46
+SELECT MIN(OrderDetailID) AS MenorOrderDetailID
+FROM OrderDetails
+WHERE Quantity % 2 = 0;
+
+Atividade 47
+SELECT MAX(OrderID) AS MaiorOrderID
+FROM OrderDetails
+ORDER BY ProductID DESC;
+
+Atividade 48
+SELECT MIN(Quantity) AS MenorQuantidade
+FROM OrderDetails
+WHERE ProductID LIKE '%5';
+
+Atividade 49
+SELECT MAX(OrderDetailID) AS MaiorOrderDetailID
+FROM OrderDetails
+WHERE Quantity < 20;
+
+Atividade 50
+SELECT MIN(OrderID) AS MenorOrderID
+FROM OrderDetails
+WHERE Quantity > 25;
+-----------------------------------------------
+Atividade 1
+SELECT COUNT(*) AS TotalRegistros
+FROM OrderDetails;
+
+Atividade 2
+SELECT COUNT(DISTINCT OrderID) AS TotalPedidos
+FROM OrderDetails;
+
+Atividade 3
+SELECT COUNT(DISTINCT ProductID) AS TotalProdutos
+FROM OrderDetails;
+
+Atividade 4
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity > 10;
+
+Atividade 5
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID = 5;
+
+Atividade 6
+SELECT COUNT(ProductID) AS Total
+FROM OrderDetails
+WHERE Quantity < 20;
+
+Atividade 7
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderDetailID % 2 = 0;
+
+Atividade 8
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity BETWEEN 5 AND 15;
+
+Atividade 9
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID > 50;
+
+Atividade 10
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE ProductID = 3;
+
+Atividade 11
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity % 3 = 0;
+
+Atividade 12
+SELECT COUNT(DISTINCT OrderID) AS TotalPedidos
+FROM OrderDetails
+WHERE OrderID > 100;
+
+Atividade 13
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderDetailID < 20;
+
+Atividade 14
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE ProductID < 8;
+
+Atividade 15
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity > 25;
+
+Atividade 16
+SELECT COUNT(ProductID) AS Total
+FROM OrderDetails
+WHERE OrderID < 15;
+
+Atividade 17
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity < 5;
+
+Atividade 18
+SELECT COUNT(DISTINCT OrderID) AS TotalPedidos
+FROM OrderDetails
+WHERE Quantity > 30;
+
+Atividade 19
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE ProductID % 2 = 0;
+
+Atividade 20
+SELECT COUNT(OrderDetailID) AS Total
+FROM OrderDetails
+WHERE Quantity BETWEEN 10 AND 20;
+
+Atividade 21
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE ProductID > 15;
+
+Atividade 22
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderDetailID LIKE '1%';
+
+Atividade 23
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID = 10;
+
+Atividade 24
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity LIKE '%0';
+
+Atividade 25
+SELECT COUNT(OrderID) AS Total
+FROM OrderDetails
+WHERE ProductID < 4;
+
+Atividade 26
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity < 12;
+
+Atividade 27
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderDetailID > 100;
+
+Atividade 28
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID = 8;
+
+Atividade 29
+SELECT COUNT(ProductID) AS Total
+FROM OrderDetails
+WHERE Quantity > 15;
+
+Atividade 30
+SELECT COUNT(OrderDetailID) AS Total
+FROM OrderDetails
+WHERE Quantity % 2 <> 0;
+
+Atividade 31
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE ProductID BETWEEN 2 AND 10;
+
+Atividade 32
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID > 20;
+
+Atividade 33
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity = 10;
+
+Atividade 34
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderDetailID LIKE '%3';
+
+Atividade 35
+SELECT COUNT(DISTINCT ProductID) AS TotalProdutos
+FROM OrderDetails
+WHERE Quantity > 18;
+
+Atividade 36
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID < 50;
+
+Atividade 37
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity = 5;
+
+Atividade 38
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE ProductID LIKE '4%';
+
+Atividade 39
+SELECT COUNT(DISTINCT OrderID) AS TotalPedidos
+FROM OrderDetails
+WHERE Quantity > 15;
+
+Atividade 40
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderDetailID < 25;
+
+Atividade 41
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID BETWEEN 30 AND 70;
+
+Atividade 42
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE ProductID = 7;
+
+Atividade 43
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity > 20;
+
+Atividade 44
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID > 15;
+
+Atividade 45
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE ProductID LIKE '%6';
+
+Atividade 46
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity BETWEEN 7 AND 14;
+
+Atividade 47
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID > 90;
+
+Atividade 48
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderDetailID < 50;
+
+Atividade 49
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE Quantity > 30;
+
+Atividade 50
+SELECT COUNT(*) AS Total
+FROM OrderDetails
+WHERE OrderID BETWEEN 10 AND 40;
